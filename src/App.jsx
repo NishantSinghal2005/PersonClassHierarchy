@@ -30,7 +30,7 @@ class Teacher extends Person {
 
 /* ===== DATA ===== */
 const people = [
-  new Student("Aastha", 21, "Computer Science"),
+  new Student("humeshu", 21, "Computer Science"),
   new Teacher("Dr. Sharma", 45, "Data Structures"),
 ];
 
